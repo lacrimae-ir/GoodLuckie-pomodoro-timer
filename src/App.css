@@ -1,0 +1,159 @@
+#root {
+  width: 320px;
+  height: 320px;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Jersey 10", sans-serif;
+  text-align: center;
+  letter-spacing: 12px;
+
+  -webkit-app-region: drag;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+}
+
+#root {
+  background: transparent;
+}
+#root {
+  -webkit-app-region: drag;
+}
+body {
+  background: transparent;
+}
+
+html {
+  background: transparent;
+}
+.button {
+  -webkit-app-region: no-drag;
+}
+.homeContainer {
+  width: 320px;
+  height: 320px;
+
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: auto;
+  position: relative; 
+}
+
+.button, .imageButton, .closeButton, .homeButton {
+  -webkit-app-region: no-drag; /* Area tombol HARUS no-drag supaya bisa diklik */
+  cursor: pointer;
+  position: relative;
+  z-index: 99; /* Kasih angka gede sekalian */
+}
+
+.homeControls {
+  position: absolute;
+  top: 50px; 
+  left: 160px;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  gap: 10px;
+}
+
+.homeTimer {
+  position: absolute;
+  top: 50px;    
+  left: 50%;
+  color: rgb(255, 255, 255);
+  text-shadow: 2px 2px rgb(152, 203, 229);
+
+  transform: translateX(-50%);
+
+  font-size: 70px;
+}
+
+/* Styling khusus angka di halaman Analysis */
+.analysisTimer {
+  font-size: 35px !important; /* Mengecilkan sedikit agar jam/menit/detik muat */
+  top: 70px !important;
+  letter-spacing: 5px !important;
+}
+
+.analysisLabel {
+  position: absolute;
+  top: 150px;
+  width: 100%;
+  color: white;
+  text-shadow: 2px 2px rgb(152, 203, 229);
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-align: center;
+  left: 0;
+  z-index: 5;
+}
+
+/* (Opsional) Jika kamu ingin tombol BACK ada jarak khusus */
+.homeContent .homeButton {
+  cursor: pointer;
+}
+
+.imageButton {
+  background-color: rgb(193, 240, 240);
+  padding: 0.3em 0.7em;
+  color: rgb(156, 171, 171);
+  font-size: 15px;
+  border: solid rgb(156, 215, 243);
+}
+
+.closeButton {
+  position: absolute;
+  right: 12px;
+
+  background: none;
+  border: none;
+  padding: 0;
+
+  cursor: pointer;
+  z-index: 10;
+}
+
+.closeButton img {
+  width: 40px;
+  height: 40px;
+
+  image-rendering: pixelated;
+}
+
+.homeButton {
+  background : transparent;
+  margin-top: 270px;
+  text-shadow: 1px 1px #0a83e6;
+}
+
+.homeButton {
+  position: relative;
+  z-index: 5;
+}
+
+.homeContainer.background {
+  background-image: url("./assets/background.png");
+}
+.homeContainer {
+  position: relative;
+}
+
+.slimey {
+  position: absolute;
+  bottom: 10px; /* atur tinggi slime dari bawah */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 250px; /* atur ukuran slime */
+  z-index: 2;
+}
